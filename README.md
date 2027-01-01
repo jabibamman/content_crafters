@@ -54,7 +54,7 @@ The script will create a namespace, deployment, and service for the application.
 
 ### For the environment variables
 
-We use a secret service to store the environment variables. You can create the secret using the following command:
+We use a secret service to store the environment variables. The values in `secret.yaml` are placeholders (`change-me`): replace `mongo-uri`, `mongo-username` and `mongo-password` with your own base64 encoded values, and never commit them. You can then create the secret using the following command:
 
 ```bash
 kubectl apply -f secret.yaml
